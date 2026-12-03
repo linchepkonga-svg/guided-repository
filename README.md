@@ -1,5 +1,5 @@
  
-Hands-on Express.js practice reository for Web Technologies II. 
+Hands-on Express.js practice repository for Web Technologies II. 
  
 1. Run `npm install` 
 2. Run `npm run dev` 
